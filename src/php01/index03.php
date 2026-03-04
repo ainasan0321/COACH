@@ -1,3 +1,6 @@
 <?php
-const FELANGUAGE = "Vue.js";
-echo FELANGUAGE;
+$name1 = "Sato" . "Taro";
+$name2 = "Tanaka";
+
+echo $name1 . "jiro"
+echo "<br />";
